@@ -7,7 +7,7 @@ bitti = False
 can = 100
 iksir = 3
 iksird = 20
-dusmanlar = [("goblin", 20),("ork",30),("boss",30)]
+dusmanlar = [("körmüs", 20),("tepe göz",30),("erlik han",30)]
 
 for dusman, hasar in dusmanlar:
     if bitti:
